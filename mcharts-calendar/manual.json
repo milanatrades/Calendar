@@ -1,0 +1,16 @@
+{
+  "note": "Dates checked by hand on the official sites (4 Dec 2026). The robot uses them only for a source it could not read. Times are local to the bank.",
+  "dates": {
+    "boc":  { "hm": "09:45", "tz": "NY",  "src": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+              "d": ["2027-01-27", "2027-03-03", "2027-04-28", "2027-06-02", "2027-07-21", "2027-09-08", "2027-10-27", "2027-12-08"] },
+    "rba":  { "hm": "14:30", "tz": "SYD", "src": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
+              "d": ["2026-12-08", "2027-02-09", "2027-03-23", "2027-05-04", "2027-06-22", "2027-08-10", "2027-09-28", "2027-11-02", "2027-12-14"] },
+    "snb":  { "hm": "09:30", "tz": "ZRH", "src": "https://www.snb.ch/en/ifor/media/id/media_events",
+              "d": ["2026-12-10", "2027-03-18", "2027-06-24", "2027-09-23", "2027-12-16"] },
+    "rbnz": { "hm": "14:00", "tz": "AKL", "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+              "d": ["2026-12-09", "2027-02-10", "2027-03-17", "2027-05-05", "2027-06-16", "2027-12-08"] },
+    "retail":  { "hm": "08:30", "tz": "NY", "src": "https://www.census.gov/economic-indicators/calendar-listview.html", "d": ["2026-12-16", "2027-01-15", "2027-02-17", "2027-03-16"] },
+    "durable": { "hm": "08:30", "tz": "NY", "src": "https://www.census.gov/economic-indicators/calendar-listview.html", "d": ["2026-12-23", "2027-01-27", "2027-02-25", "2027-03-25"] },
+    "housing": { "hm": "08:30", "tz": "NY", "src": "https://www.census.gov/economic-indicators/calendar-listview.html", "d": ["2026-12-17", "2027-01-20", "2027-02-18", "2027-03-17"] }
+  }
+}
